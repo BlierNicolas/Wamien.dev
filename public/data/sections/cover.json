@@ -26,10 +26,10 @@
                     "id": 2,
                     "locales": {
                         "en": {
-                            "description": "Experienced in front-end development, software architecture, performance optimization, and gameplay feature integration. Comfortable working in Agile environments and collaborating within multidisciplinary teams."
+                            "description": "Experienced in front-end development, software architecture, performance optimization, and gameplay feature integration. Integrating artificial intelligence tools into the development process to improve efficiency and the quality of work. Comfortable working in Agile environments and collaborating within multidisciplinary teams."
                         },
                         "fr": {
-                            "description": "Expérience en développement frontend, architecture logicielle, optimisation de performances et intégration de fonctionnalités gameplay. Habitué aux environnements Agile et à la collaboration multidisciplinaire."
+                            "description": "Expérience en développement frontend, architecture logicielle, optimisation de performances et intégration de fonctionnalités gameplay. Intégration d'outils d'intelligence artificielle dans le processus de développement afin d'améliorer l'efficacité et la qualité du travail. Habitué aux environnements Agile et à la collaboration multidisciplinaire."
                         }
                     }
                 }
