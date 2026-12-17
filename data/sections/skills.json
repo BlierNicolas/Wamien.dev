@@ -77,18 +77,18 @@
                     "id": 4,
                     "dateStart": null,
                     "img": null,
-                    "fallbackFaIcon": "fa-solid fa-check-double",
+                    "fallbackFaIcon": "fa-solid fa-robot",
                     "fallbackFaIconColor": null,
                     "percentage": null,
                     "locales": {
                         "en": {
-                            "title": "Usability Testing",
-                            "description": "Enhancing user experiences through comprehensive usability testing.",
+                            "title": "AI usage",
+                            "description": "Manages AI from the keyboard to the token, thereby speeding up development whilst allowing me to retain control over the ideas and intentions behind my projects.",
                             "level": null
                         },
                         "fr": {
-                            "title": "Tests d'Utilisabilité",
-                            "description": "Expérimenté dans l'amélioration des expériences utilisateur grâce à des tests d'utilisabilité.",
+                            "title": "Utilisation de l'IA",
+                            "description": "Mène à l'IA du clavier au token afin d'accélérer le développement tout en gardant le contrôle sur les idées et les intensions de mes projets.",
                             "level": null
                         }
                     }

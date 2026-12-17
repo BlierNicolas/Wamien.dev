@@ -369,6 +369,47 @@
                         {"faIcon": "fa-solid fa-globe", "href": "https://wastedonmarathon.com/", "stringKey": "visit_website"},
                         {"faIcon": "fa-brands fa-gitlab", "href": "https://gitlab.com/wastedondestiny/wasted-on-marathon", "stringKey": "view_source"}
                     ]
+                },
+                {
+                    "id": 17,
+                    "img": "images/portfolio/syncord.svg",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": "#c5cc8f",
+                    "category": "website",
+                    "locales": {
+                        "en": {
+                            "title": "SynCord",
+                            "description": "Synchroniser between Google Calendar and Discord Guilds, programmed with the help of Claude Code.",
+                            "tags": ["site web", "claude code", "gitlab", "vikunja", "source-avaible"]
+                        },
+                        "fr": {
+                            "title": "SynCord",
+                            "description": "Synchroniseur entre des calendriers Google et des guildes Discord, programmé à l'aide de Claude Code.",
+                            "tags": ["site web", "claude code", "gitlab", "vikunja", "open-source"]
+                        }
+                    },
+                    "links": [
+                        {"faIcon": "fa-brands fa-gitlab", "href": "https://gitlab.com/karmageddon-games/syncord", "stringKey": "view_source"}
+                    ]
+                },
+                {
+                    "id": 18,
+                    "img": "images/portfolio/marjo-ia.svg",
+                    "fallbackFaIcon": "",
+                    "fallbackFaIconColor": "#c5cc8f",
+                    "category": "tool",
+                    "locales": {
+                        "en": {
+                            "title": "Marjo-IA",
+                            "description": "Handles code review of merge requests and warns devs if errors can occur, programmed with the help of Claude Code.",
+                            "tags": ["tool", "code review", "merge request", "claude code", "gitlab"]
+                        },
+                        "fr": {
+                            "title": "'Marjo-IA'",
+                            "description": "Procède au code review et notifie les développeurs si des problèmes peuvent survenir dans les merge requests, programmé à l'aide de Claude Code.",
+                            "tags": ["tool", "code review", "merge request", "claude code", "gitlab"]
+                        }
+                    }
                 }
             ]
         }
